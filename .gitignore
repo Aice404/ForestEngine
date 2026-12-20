@@ -1,0 +1,14 @@
+/build/
+/out/
+/.vs/
+*.exe
+*.ini
+*.obj
+*.pdb
+*.user
+*.asciiwall
+*.part
+*.mp4
+!assets/gates.mp4
+native-frame.bmp
+
